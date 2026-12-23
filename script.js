@@ -22,9 +22,10 @@ const commands = {
   ],
 
   skills: () => [
-    "HTML | CSS | Python | Java",
-    "JavaFX | SQL | Git | GitHub",
-    "More skills will be added as I learn."
+    "HTML | CSS | JavaScript | React | TypeScript",
+    "Python | FastAPI | REST APIs | Java | JavaFX",
+    "SQL | Linux | Git | GitHub",
+    "Currently expanding my full-stack development skills."
   ],
 
   projects: () => {
